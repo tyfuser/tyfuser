@@ -27,12 +27,12 @@ B.Eng. @ Beijing University of Posts and Telecommunications (BUPT) · Visiting R
 
 | Project | Domain | Stack | Highlights |
 | :--- | :--- | :--- | :--- |
-| **[inference-trace](https://github.com/tyfuser/inference-trace)** | **AI Infra** | `llama.cpp` · `Node.js` · `Web` | Streaming LLM inference profiler with real request traces, concurrency comparisons (TTFT p95, throughput, SLA pass rate), and reproducible benchmarks. · [Live Demo](https://tyfuser.github.io/inference-trace/) |
-| **[CharacterChat](https://github.com/tyfuser/CharacterChat)** | **AI Full-Stack / Agent** | `Python` · `FastAPI` · `React` · `TypeScript` | Multi-Agent conversation & autonomous group discussion system with character orchestration, streaming dialogue, and full-stack architecture. |
-| **[ChatNote-Web](https://github.com/tyfuser/ChatNote-Web)** | **AI Full-Stack / RAG** | `TypeScript` · `React` · `RAG` | AI knowledge base & companion web platform with RAG Q&A (citation-grounded), SM-2 spaced repetition flashcards, OAuth, and extension sync. |
-| **[CubeAI-FlowDecompose](https://github.com/tyfuser/CubeAI-FlowDecompose)** | **Multimodal AI** | `Python` · `FastAPI` · `React` | Intelligent multimodal video analysis and workflow decomposition assistant platform. |
+| **[paged-infer](https://github.com/tyfuser/paged-infer)** | **AI Infra (Core)** | `C++17` · `Python` · `C ABI` | From-scratch LLM serving engine core: Paged KV BlockAllocator (CoW + APC LRU), GQA PagedAttention kernel (`max_abs_err < 1e-7`), Chunked Prefill (+56% throughput, -74% TTFT p95), and MoE Top-K router diagnostics. |
+| **[hybrid-rag-agent](https://github.com/tyfuser/hybrid-rag-agent)** | **Multi-Agent / RAG** | `Python` · `BM25` · `RRF` | 4-stage closed-loop Multi-Agent + Hybrid RAG (BM25 + Dense + RRF + Rerank) with Tool-Calling timeout circuit-breakers, citation-grounding verifier, and reproducible Recall/MRR/NDCG ablation harness. |
+| **[inference-trace](https://github.com/tyfuser/inference-trace)** | **AI Infra / Profiling** | `llama.cpp` · `Node.js` · `Docker` | Streaming LLM inference profiler with real request traces, concurrency comparisons (TTFT p95, throughput, SLA pass rate), and reproducible benchmarks. · [Live Demo](https://tyfuser.github.io/inference-trace/) |
+| **[CharacterChat](https://github.com/tyfuser/CharacterChat)** | **AI Full-Stack** | `Python` · `FastAPI` · `React` · `TS` | Multi-Agent conversation & autonomous group discussion system with Docker Compose deployment, API test suite, and GitHub Actions CI. |
+| **[ChatNote-Web](https://github.com/tyfuser/ChatNote-Web)** | **AI Full-Stack / RAG** | `TypeScript` · `React` · `RAG` | AI knowledge base & companion web platform with citation-grounded RAG Q&A, SM-2 spaced repetition flashcards, OAuth, and extension sync. |
 | **[depth-stream](https://github.com/tyfuser/depth-stream)** | **3D Vision / Embodied** | `RGB-D` · `Three.js` · `WebGL` | Measured RGB-D capture replay and interactive 3D fused point-cloud sectioning in the browser. · [Live Demo](https://tyfuser.github.io/depth-stream/) |
-| **[query-theatre](https://github.com/tyfuser/query-theatre)** | **Systems / Data Infra** | `DuckDB` · `SQL` · `JavaScript` | Side-by-side DuckDB execution plan profiler comparing row flow and operator cost across equivalent SQL queries. · [Live Demo](https://tyfuser.github.io/query-theatre/) |
 
 ---
 
