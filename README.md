@@ -28,7 +28,7 @@ B.Eng. @ Beijing University of Posts and Telecommunications (BUPT) · Visiting R
 | Project | Domain | Stack | Highlights |
 | :--- | :--- | :--- | :--- |
 | **[paged-infer](https://github.com/tyfuser/paged-infer)** | **AI Infra (Core)** | `C++17` · `CUDA/HIP` · `NEON` · `Python` | From-scratch LLM inference engine: **1,026.7 GB/s** 4-warp `float4` PagedAttention v2 & **58.4 us (31x)** FP16 Split-KV FlashDecoding on **NVIDIA A800** + real **`Qwen2.5-0.5B-Instruct`** C++17/NEON CPU (**79.9 tok/s** Q8_0, **294.7 MiB** Q4_0, **2.80x** Prefix Caching TTFT speedup, OpenAI SSE & `/metrics`). |
-| **[hybrid-rag-agent](https://github.com/tyfuser/hybrid-rag-agent)** | **Multi-Agent / RAG** | `Python` · `PyTorch` · `BM25` · `BGE` | 4-stage Multi-Agent + Hybrid RAG evaluated on **BEIR SciFact (5,183 biomedical abstracts)** with pure-PyTorch **`BAAI/bge-small-en-v1.5`** (**83.7% Recall@10**, **78.7% Recall@5**, **0.7022 NDCG@10**), Tool-Calling circuit-breakers, hallucination audit & SSE. |
+| **[hybrid-rag-agent](https://github.com/tyfuser/hybrid-rag-agent)** | **Multi-Agent / RAG** | `Python` · `PyTorch` · `BM25` · `BGE` | 4-stage Multi-Agent + Hybrid RAG benchmarked on **BEIR SciFact (5,183 biomedical abstracts)** with pure-PyTorch **`BAAI/bge-small-en-v1.5`** (`hybrid_rerank`: **83.7% Recall@10 / 0.6980 NDCG@10**; `hybrid`: **78.7% Recall@5** vs 76.7% pure BGE-small), non-blocking Tool-Calling circuit-breakers, hallucination audit & SSE. |
 | **[inference-trace](https://github.com/tyfuser/inference-trace)** | **AI Infra / Profiling** | `llama.cpp` · `Node.js` · `Docker` | Streaming LLM inference profiler with real request traces, concurrency comparisons (TTFT p95, throughput, SLA pass rate), and reproducible benchmarks. · [Live Demo](https://tyfuser.github.io/inference-trace/) |
 | **[CharacterChat](https://github.com/tyfuser/CharacterChat)** | **AI Full-Stack** | `Python` · `FastAPI` · `React` · `TS` | Multi-Agent conversation & autonomous group discussion system with Docker Compose deployment, API test suite, and GitHub Actions CI. |
 | **[ChatNote-Web](https://github.com/tyfuser/ChatNote-Web)** | **AI Full-Stack / RAG** | `TypeScript` · `React` · `RAG` | AI knowledge base & companion web platform with citation-grounded RAG Q&A, SM-2 spaced repetition flashcards, OAuth, and extension sync. |
@@ -38,7 +38,7 @@ B.Eng. @ Beijing University of Posts and Telecommunications (BUPT) · Visiting R
 
 ### Technical Stack
 
-- **Systems & AI Infra:** `C / C++` · `Python` · `HIP / ROCm` · `vLLM` · `SGLang` · `llama.cpp` · `TensorRT` · `ONNX Runtime` · `Linux` · `gdb / rocgdb` · `Docker`
+- **Systems & AI Infra:** `C / C++` · `Python` · `CUDA` · `HIP / ROCm` · `ARM NEON` · `vLLM` · `SGLang` · `llama.cpp` · `TensorRT` · `ONNX Runtime` · `Linux` · `gdb / rocgdb` · `Docker`
 - **LLM & Multi-Agent:** `PyTorch` · `LoRA / SFT / DPO` · `Qwen-VL` · `Multi-Agent Orchestration` · `Hybrid RAG` · `Tool Calling` · `FastAPI`
 - **Client, Web & Robotics:** `TypeScript` · `React` · `ROS / ROS2` · `3D Vision / SLAM` · `WebGL / Three.js`
 
