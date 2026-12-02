@@ -1,0 +1,57 @@
+# Yifan Tang (唐一帆)
+
+**M.S. in Computer Science @ Institute of Computing Technology, Chinese Academy of Sciences (ICT, CAS)**  
+B.Eng. @ Beijing University of Posts and Telecommunications (BUPT) · Visiting Research @ Nanyang Technological University (NTU)
+
+**Focus:** `AI Infra & LLM Inference` · `Heterogeneous Kernels (HIP/ROCm)` · `Multi-Agent & AI Full-Stack` · `Embodied AI Systems`
+
+[![Email](https://img.shields.io/badge/Email-yifant584%40gmail.com-1f2937?style=flat-square&logo=gmail&logoColor=white)](mailto:yifant584@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-tyfuser-1f2937?style=flat-square&logo=github&logoColor=white)](https://github.com/tyfuser)
+[![Location](https://img.shields.io/badge/Location-Beijing%2C%20China-1f2937?style=flat-square)](#)
+
+---
+
+### Selected Experience
+
+| Role & Organization | Period | Focus & Impact |
+| :--- | :---: | :--- |
+| **AI Infra Intern** · Hygon Information (海光信息) | 2025.10 – 2026.04 | Adapted **vLLM / SGLang** to Hygon DCU (ROCm/HIP) for **DeepSeek / Qwen-MoE**; ported & tuned **FlashAttention / PagedAttention / MoE / GEMM** kernels (Wavefront 64); resolved KV Cache OOM, RCCL deadlocks & C++/Python Core Dumps. |
+| **Core Developer** · Mimir Client (DSH Architecture) | 2026.08 – Present | Built streaming Agent interaction pipeline (event-stream incremental rendering, abort, multi-turn state sync) and standardized **Tool Calling / Plugin** bridge with validation, timeout circuit-breaking, and fallback. |
+| **Core Member (Gold Medal)** · Tsinghua CVAiLab | 2026.05 – 2026.09 | Designed end-to-end 3D vision/SLAM + C++/ROS manipulation pipeline & **ONNX/TensorRT** asynchronous edge inference for wheeled humanoid book organization; won **Gold Medal** at the World Robot Games. |
+| **Tech Lead** · Beijing Zhiyuan Wujie Tech | 2025.03 – 2025.09 | Led 0→1 cloud-edge embodied AI teleoperation & autonomy platform (C/C++, ROS, lease-based multi-client control mutex, Jetson/Orin TensorRT deployment, Docker/OTA toolchain). |
+| **Algorithm & Systems Researcher** · PUMCH (北京协和医院) | 2024.04 – 2025.02 | Fine-tuned **Qwen-VL / LLaVA-Med** (LoRA/SFT + DPO) on clinical CT/MRI datasets; built 4-stage **Multi-Agent + Hybrid RAG** (BM25 + Dense + Rerank) with Tool Calling to specialized segmentation models. |
+
+---
+
+### Featured Open-Source Projects
+
+| Project | Domain | Stack | Highlights |
+| :--- | :--- | :--- | :--- |
+| **[inference-trace](https://github.com/tyfuser/inference-trace)** | **AI Infra** | `llama.cpp` · `Node.js` · `Web` | Streaming LLM inference profiler with real request traces, concurrency comparisons (TTFT p95, throughput, SLA pass rate), and reproducible benchmarks. · [Live Demo](https://tyfuser.github.io/inference-trace/) |
+| **[CharacterChat](https://github.com/tyfuser/CharacterChat)** | **AI Full-Stack / Agent** | `Python` · `FastAPI` · `React` · `TypeScript` | Multi-Agent conversation & autonomous group discussion system with character orchestration, streaming dialogue, and full-stack architecture. |
+| **[ChatNote-Web](https://github.com/tyfuser/ChatNote-Web)** | **AI Full-Stack / RAG** | `TypeScript` · `React` · `RAG` | AI knowledge base & companion web platform with RAG Q&A (citation-grounded), SM-2 spaced repetition flashcards, OAuth, and extension sync. |
+| **[CubeAI-FlowDecompose](https://github.com/tyfuser/CubeAI-FlowDecompose)** | **Multimodal AI** | `Python` · `FastAPI` · `React` | Intelligent multimodal video analysis and workflow decomposition assistant platform. |
+| **[depth-stream](https://github.com/tyfuser/depth-stream)** | **3D Vision / Embodied** | `RGB-D` · `Three.js` · `WebGL` | Measured RGB-D capture replay and interactive 3D fused point-cloud sectioning in the browser. · [Live Demo](https://tyfuser.github.io/depth-stream/) |
+| **[query-theatre](https://github.com/tyfuser/query-theatre)** | **Systems / Data Infra** | `DuckDB` · `SQL` · `JavaScript` | Side-by-side DuckDB execution plan profiler comparing row flow and operator cost across equivalent SQL queries. · [Live Demo](https://tyfuser.github.io/query-theatre/) |
+
+---
+
+### Technical Stack
+
+- **Systems & AI Infra:** `C / C++` · `Python` · `HIP / ROCm` · `vLLM` · `SGLang` · `llama.cpp` · `TensorRT` · `ONNX Runtime` · `Linux` · `gdb / rocgdb` · `Docker`
+- **LLM & Multi-Agent:** `PyTorch` · `LoRA / SFT / DPO` · `Qwen-VL` · `Multi-Agent Orchestration` · `Hybrid RAG` · `Tool Calling` · `FastAPI`
+- **Client, Web & Robotics:** `TypeScript` · `React` · `ROS / ROS2` · `3D Vision / SLAM` · `WebGL / Three.js`
+
+---
+
+### Honors & Awards
+
+- **Gold Medal** — World Robot Games (Wheeled Humanoid Book Organization, Tsinghua CVAiLab)
+- **Gold Medal (¥20,000+)** — RayNeo AR Smart Glasses Agent Competition
+- **Best Practice Award (¥20,000+)** — IntuitionX Hackathon
+- **Meritorious Winner (M Award)** — MCM/ICM Mathematical Contest in Modeling
+- **First-Class Scholarship** — Beijing University of Posts and Telecommunications (Direct Admission to ICT, CAS)
+
+---
+
+*Open to **AI Infra / AI Full-Stack / Algorithm & Agent** internship opportunities (3–6 months, Beijing or remote). Feel free to reach out via [yifant584@gmail.com](mailto:yifant584@gmail.com).*
