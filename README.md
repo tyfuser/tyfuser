@@ -11,6 +11,27 @@ B.Eng. @ BUPT · Visiting Research @ NTU · Ex-AI Infra Intern @ Hygon Informati
 
 ---
 
+### Featured Interactive End-to-End Demo
+
+<table>
+  <tr>
+    <td width="52%" valign="top">
+      <a href="https://tyfuser.github.io/shelf-agent-3d/"><img src="https://raw.githubusercontent.com/tyfuser/shelf-agent-3d/main/docs/hero_demo.png" alt="shelf-agent-3d Live 3D Robot Librarian Sandbox" width="100%"/></a>
+    </td>
+    <td width="48%" valign="top">
+      <h3><a href="https://github.com/tyfuser/shelf-agent-3d">shelf-agent-3d</a> · End-to-End 3D Embodied Agent</h3>
+      <p><b>Type natural language → watch a 3D wheeled humanoid organize a library in your browser</b> (zero ROS/GPU install, inspired by our World Robot Games Gold Medal task).</p>
+      <ul>
+        <li><b>Full-Stack Loop:</b> Streaming Agent <code>Perceive → Plan → Tool Call → Verify</code> + Three.js 2-link analytical IK + latching <b>E-Stop</b> &amp; live <code>DropOldest</code> vs <code>FIFO</code> latency chaos lab</li>
+        <li><b>Run Anywhere:</b> Instant browser sandbox or 1-command Python/Docker backend supporting OpenAI &amp; local <code>paged-infer</code></li>
+      </ul>
+      <p><a href="https://tyfuser.github.io/shelf-agent-3d/"><b>▶ Launch Live 3D Sandbox →</b></a> · <a href="https://github.com/tyfuser/shelf-agent-3d"><b>Source &amp; Docker</b></a></p>
+    </td>
+  </tr>
+</table>
+
+---
+
 ### Flagship Open-Source Systems
 
 <table>
