@@ -25,21 +25,21 @@ B.Eng. @ BUPT · Visiting Research @ NTU · Ex-AI Infra Intern @ Hygon Informati
       <p><a href="https://github.com/tyfuser/paged-infer"><img src="https://raw.githubusercontent.com/tyfuser/paged-infer/main/docs/bench_chart.png" alt="paged-infer benchmarks" width="100%"/></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/tyfuser/wave64-audit">wave64-audit</a> · GPU Tooling &amp; ROCm</h3>
-      <p><b>Zero-dep CUDA Warp-32 → ROCm / Hygon DCU Wavefront-64 static linter</b> (11 rules <code>W64-001..011</code>, SARIF v2.1.0, GitHub Action, MCP stdio server) + interactive browser debugger.</p>
+      <h3><a href="https://github.com/tyfuser/wave64-audit">wave64-audit</a> · GPU Tooling, KV &amp; 8×A800</h3>
+      <p><b>Zero-dep CUDA Warp-32 → ROCm / Hygon DCU Wavefront-64 static linter</b> (11 rules <code>W64-001..011</code>, SARIF v2.1.0, GitHub Action, workspace-scoped MCP server) + live browser debugger.</p>
       <ul>
-        <li><b>Catches silent Wave-64 bugs:</b> 32-bit shuffle masks, missing <code>offset=32</code> reductions, 64-bit ballot truncation, LDS bank conflicts, unguarded PTX</li>
-        <li><b>Interactive Playground:</b> <a href="https://tyfuser.github.io/wave64-audit/"><b>Launch wave64-sim Live →</b></a></li>
+        <li><b><a href="https://github.com/tyfuser/wave64-audit">wave64-audit</a>:</b> Catches 32-bit shuffle masks, missing <code>offset=32</code> reductions, ballot truncation &amp; unguarded PTX · <a href="https://tyfuser.github.io/wave64-audit/"><b>Live wave64-sim →</b></a></li>
+        <li><b><a href="https://github.com/tyfuser/kvtop">kvtop</a> (<code>prefix-xray</code> + <code>proxy</code>):</b> <code>nvtop</code> &amp; HTTP proxy for vLLM V1, SGLang &amp; <code>paged-infer</code> KV fragmentation &amp; 1-token prefix misses · <a href="https://tyfuser.github.io/kvtop/"><b>Live 60 FPS Playground →</b></a></li>
+        <li><b><a href="https://github.com/tyfuser/a800-ep-xray">a800-ep-xray</a>:</b> 8×A800 (400 GB/s NV8) Fabric Doctor &amp; MoE EP8/TP8 Zipf straggler simulator with real A800 topology &amp; CUDA P2P probe · <a href="https://tyfuser.github.io/a800-ep-xray/"><b>Live 8-GPU Explorer →</b></a></li>
       </ul>
-      <p><b>Also: <a href="https://github.com/tyfuser/kvtop">kvtop</a> (<code>prefix-xray</code>)</b> — <code>nvtop</code> for vLLM, SGLang &amp; <code>paged-infer</code> KV-cache fragmentation, preemption storms &amp; 1-token prefix-cache misses + MCP server. · <a href="https://tyfuser.github.io/kvtop/"><b>Live 60 FPS Playground →</b></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/tyfuser/edge-trt-pipeline">edge-trt-pipeline</a> · Embodied Real-Time C++17</h3>
-      <p><b>3-stage zero-copy async edge inference &amp; control pipeline</b> with wait-free seqlock lease authority, latching fail-safe E-Stop + watchdog, and <code>DropOldest</code> backpressure.</p>
+      <p><b>3-stage zero-copy async edge inference &amp; control pipeline</b> with wait-free seqlock lease authority, command-space-aware fail-safe E-Stop + watchdog, and <code>DropOldest</code> backpressure.</p>
       <ul>
-        <li><b>Lock-Free SPSC Ring:</b> <code>318.3 M ops/s</code>, <code>79x</code> lower p99 vs mutex; ASan + UBSan + TSan CI verified</li>
+        <li><b>Lock-Free SPSC Ring:</b> <code>274.4 M ops/s</code>, <code>102x</code> lower p99 vs 0-alloc mutex ring; <code>71.1 M auth/s</code> under live contention; ASan + UBSan + TSan CI verified</li>
         <li><b>Interactive Replay:</b> <a href="https://tyfuser.github.io/edge-trt-pipeline/"><b>Launch Live Control &amp; E-Stop Visualizer →</b></a></li>
       </ul>
       <p><a href="https://github.com/tyfuser/edge-trt-pipeline"><img src="https://raw.githubusercontent.com/tyfuser/edge-trt-pipeline/main/docs/latency_chart.png" alt="edge-trt-pipeline latency" width="100%"/></a></p>
