@@ -11,21 +11,18 @@ B.Eng. @ BUPT · Visiting Research @ NTU · Ex-AI Infra Intern @ Hygon Informati
 
 ---
 
-### Featured Interactive End-to-End Demo
+### Featured End-to-End Full-Stack Product
 
 <table>
   <tr>
-    <td width="52%" valign="top">
-      <a href="https://tyfuser.github.io/shelf-agent-3d/"><img src="https://raw.githubusercontent.com/tyfuser/shelf-agent-3d/main/docs/hero_demo.png" alt="shelf-agent-3d Live 3D Robot Librarian Sandbox" width="100%"/></a>
-    </td>
-    <td width="48%" valign="top">
-      <h3><a href="https://github.com/tyfuser/shelf-agent-3d">shelf-agent-3d</a> · End-to-End 3D Embodied Agent</h3>
-      <p><b>Type natural language → watch a 3D wheeled humanoid organize a library in your browser</b> (zero ROS/GPU install, inspired by our World Robot Games Gold Medal task).</p>
+    <td width="100%" valign="top">
+      <h3><a href="https://github.com/tyfuser/citelens">CiteLens</a> · Local NotebookLM &amp; Verifiable PDF Research Workspace</h3>
+      <p><b>Drop any PDF research paper → ask questions with real-time streaming answers → click any <code>[p.X · #Y]</code> citation to jump straight to the exact page &amp; glowing bounding-box highlight on the original PDF.</b></p>
       <ul>
-        <li><b>Full-Stack Loop:</b> Streaming Agent <code>Perceive → Plan → Tool Call → Verify</code> + Three.js 2-link analytical IK + latching <b>E-Stop</b> &amp; live <code>DropOldest</code> vs <code>FIFO</code> latency chaos lab</li>
-        <li><b>Run Anywhere:</b> Instant browser sandbox or 1-command Python/Docker backend supporting OpenAI &amp; local <code>paged-infer</code></li>
+        <li><b>Modern Full-Stack:</b> <code>React 19 + TypeScript + Tailwind v4 + PDF.js</code> 3-pane workspace (HiDPI Fit-Width viewer, lazy rendering, Light/Dark theme, 3D-flip Study Flashcards) + <code>FastAPI + SQLite FTS5 + PyMuPDF</code> 2-column spatial bbox parser + <code>BAAI/bge-small-en-v1.5</code> hybrid RRF retrieval</li>
+        <li><b>Claim-Level Verification &amp; Privacy:</b> Audits every sentence for missing/mismatched page citations, fabricated statistics, and polarity flips; runs 100% offline or connects to <b>OpenAI / DeepSeek / Ollama / local <code>paged-infer</code></b> via <code>docker compose up</code></li>
       </ul>
-      <p><a href="https://tyfuser.github.io/shelf-agent-3d/"><b>▶ Launch Live 3D Sandbox →</b></a> · <a href="https://github.com/tyfuser/shelf-agent-3d"><b>Source &amp; Docker</b></a></p>
+      <p><a href="https://github.com/tyfuser/citelens"><b>Explore CiteLens (Docker &amp; Source) →</b></a> · <a href="https://tyfuser.github.io/shelf-agent-3d/"><b>Interactive 3D Robot Sandbox (shelf-agent-3d) →</b></a></p>
     </td>
   </tr>
 </table>
