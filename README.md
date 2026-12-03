@@ -1,13 +1,71 @@
 # Yifan Tang (唐一帆)
 
 **M.S. in Computer Science @ Institute of Computing Technology, Chinese Academy of Sciences (ICT, CAS)**  
-B.Eng. @ Beijing University of Posts and Telecommunications (BUPT) · Visiting Research @ Nanyang Technological University (NTU)
+B.Eng. @ BUPT · Visiting Research @ NTU · Ex-AI Infra Intern @ Hygon Information · Gold Medal @ World Robot Games (Tsinghua CVAiLab)
 
-**Focus:** `AI Infra & LLM Inference` · `Heterogeneous Kernels (HIP/ROCm)` · `Multi-Agent & AI Full-Stack` · `Embodied AI Systems`
+**Focus:** `AI Infra & LLM Inference` · `Heterogeneous Kernels (CUDA / HIP / ROCm)` · `Multi-Agent & RAG` · `Embodied AI Systems`
 
 [![Email](https://img.shields.io/badge/Email-yifant584%40gmail.com-1f2937?style=flat-square&logo=gmail&logoColor=white)](mailto:yifant584@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-tyfuser-1f2937?style=flat-square&logo=github&logoColor=white)](https://github.com/tyfuser)
 [![Location](https://img.shields.io/badge/Location-Beijing%2C%20China-1f2937?style=flat-square)](#)
+
+---
+
+### Flagship Open-Source Systems
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/tyfuser/paged-infer">paged-infer</a> · AI Infra Core</h3>
+      <p><b>From-scratch C++17 / CUDA / HIP / ARM NEON LLM inference engine</b> with real <code>Qwen2.5-0.5B-Instruct</code> weights, Paged KV Cache, Automatic Prefix Caching, and OpenAI SSE streaming.</p>
+      <ul>
+        <li><b>NVIDIA A800 Cold-L2 v5 GQA+Split-KV:</b> <code>57.7 us</code> (B=1, S=2048), <code>736.0 GB/s</code> (B=64, S=4096)</li>
+        <li><b>Apple Silicon CPU:</b> <code>79.9 tok/s</code> Q8_0 (<code>0.9998</code> CosSim), <code>74.2 tok/s</code> mixed Q4_0, <code>2.77x</code> real APC TTFT speedup</li>
+      </ul>
+      <p><a href="https://github.com/tyfuser/paged-infer"><img src="https://raw.githubusercontent.com/tyfuser/paged-infer/main/docs/bench_chart.png" alt="paged-infer benchmarks" width="100%"/></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/tyfuser/wave64-audit">wave64-audit</a> · GPU Tooling &amp; ROCm</h3>
+      <p><b>Zero-dep CUDA Warp-32 → ROCm / Hygon DCU Wavefront-64 static linter</b> (11 rules <code>W64-001..011</code>, SARIF v2.1.0, GitHub Action, MCP stdio server) + interactive browser debugger.</p>
+      <ul>
+        <li><b>Catches silent Wave-64 bugs:</b> 32-bit shuffle masks, missing <code>offset=32</code> reductions, 64-bit ballot truncation, LDS bank conflicts, unguarded PTX</li>
+        <li><b>Interactive Playground:</b> <a href="https://tyfuser.github.io/wave64-audit/"><b>Launch wave64-sim Live →</b></a></li>
+      </ul>
+      <p><b>Also: <a href="https://github.com/tyfuser/kvtop">kvtop</a> (<code>prefix-xray</code>)</b> — <code>nvtop</code> for vLLM, SGLang &amp; <code>paged-infer</code> KV-cache fragmentation, preemption storms &amp; 1-token prefix-cache misses + MCP server. · <a href="https://tyfuser.github.io/kvtop/"><b>Live 60 FPS Playground →</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/tyfuser/edge-trt-pipeline">edge-trt-pipeline</a> · Embodied Real-Time C++17</h3>
+      <p><b>3-stage zero-copy async edge inference &amp; control pipeline</b> with wait-free seqlock lease authority, latching fail-safe E-Stop + watchdog, and <code>DropOldest</code> backpressure.</p>
+      <ul>
+        <li><b>Lock-Free SPSC Ring:</b> <code>318.3 M ops/s</code>, <code>79x</code> lower p99 vs mutex; ASan + UBSan + TSan CI verified</li>
+        <li><b>Interactive Replay:</b> <a href="https://tyfuser.github.io/edge-trt-pipeline/"><b>Launch Live Control &amp; E-Stop Visualizer →</b></a></li>
+      </ul>
+      <p><a href="https://github.com/tyfuser/edge-trt-pipeline"><img src="https://raw.githubusercontent.com/tyfuser/edge-trt-pipeline/main/docs/latency_chart.png" alt="edge-trt-pipeline latency" width="100%"/></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/tyfuser/hybrid-rag-agent">hybrid-rag-agent</a> · Multi-Agent &amp; RAG</h3>
+      <p><b>4-stage Multi-Agent + Hybrid RAG (BM25 + Pure-PyTorch BGE + Rerank)</b> with bounded Tool-Calling circuit-breakers and lexical + citation grounding verification.</p>
+      <ul>
+        <li><b>BEIR SciFact (5,183 abstracts):</b> <code>83.7% Recall@10</code> / <code>0.6980 NDCG@10</code> (<code>hybrid_rerank</code>), <code>0.7022</code> dense BGE-small, <code>78.7% Recall@5</code> (<code>hybrid</code>)</li>
+        <li><b>Safety:</b> Non-starving per-tool concurrency permits + SSE abstention on unverified claims</li>
+      </ul>
+      <p><a href="https://github.com/tyfuser/hybrid-rag-agent"><img src="https://raw.githubusercontent.com/tyfuser/hybrid-rag-agent/main/docs/scifact_ablation.png" alt="hybrid-rag-agent BEIR SciFact ablation" width="100%"/></a></p>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>More Projects (inference-trace · CharacterChat · ChatNote-Web)</b></summary>
+
+| Project | Domain | Stack | Highlights |
+| :--- | :--- | :--- | :--- |
+| **[inference-trace](https://github.com/tyfuser/inference-trace)** | AI Infra / Profiling | `llama.cpp` · `Node.js` · `Docker` | Streaming LLM inference profiler with real request traces & concurrency SLA benchmarks · [Live Demo](https://tyfuser.github.io/inference-trace/) |
+| **[CharacterChat](https://github.com/tyfuser/CharacterChat)** | AI Full-Stack | `Python` · `FastAPI` · `React` · `TS` | Multi-Agent conversation & autonomous group discussion platform with Docker Compose & CI |
+| **[ChatNote-Web](https://github.com/tyfuser/ChatNote-Web)** | AI Full-Stack / RAG | `TypeScript` · `React` · `RAG` | Citation-grounded AI knowledge base with SM-2 spaced repetition flashcards & extension sync |
+
+</details>
 
 ---
 
@@ -23,36 +81,10 @@ B.Eng. @ Beijing University of Posts and Telecommunications (BUPT) · Visiting R
 
 ---
 
-### Featured Open-Source Projects
+### Technical Stack & Honors
 
-| Project | Domain | Stack | Highlights |
-| :--- | :--- | :--- | :--- |
-| **[paged-infer](https://github.com/tyfuser/paged-infer)** | **AI Infra (Core)** | `C++17` · `CUDA/HIP` · `NEON` · `Python` | From-scratch LLM inference engine: strict Cold-L2 **GQA-Grouped + Split-KV** PagedAttention v5 on **NVIDIA A800** (**57.7 us** B=1 S=2048, **736.0 GB/s** B=64 S=4096) + real **`Qwen2.5-0.5B-Instruct`** C++17/NEON CPU (**79.9 tok/s** Q8_0, **74.2 tok/s** mixed-precision Q4_0, **2.77x** APC TTFT speedup, CLI, OpenAI SSE & `/metrics`). |
-| **[wave64-audit](https://github.com/tyfuser/wave64-audit)** | **GPU Tooling / ROCm** | `Python` · `CUDA/HIP` · `SARIF` · `CI` | Zero-dependency static linter + GitHub Action catching 8 silent **CUDA Warp-32 → ROCm/Hygon DCU Wavefront-64** kernel bugs (`W64-001`..`W64-008`, SARIF v2.1.0), paired with an interactive browser visualizer. · [**Live Playground (`wave64-sim`)**](https://tyfuser.github.io/wave64-audit/) |
-| **[hybrid-rag-agent](https://github.com/tyfuser/hybrid-rag-agent)** | **Multi-Agent / RAG** | `Python` · `PyTorch` · `BM25` · `BGE` | 4-stage Multi-Agent + Hybrid RAG benchmarked on **BEIR SciFact (5,183 biomedical abstracts)** with pure-PyTorch **`BAAI/bge-small-en-v1.5`** (`hybrid_rerank`: **83.7% Recall@10 / 0.6980 NDCG@10**; `hybrid`: **78.7% Recall@5** vs 76.7% pure BGE-small), bounded Tool-Calling circuit-breakers, citation ID audit & SSE. |
-| **[edge-trt-pipeline](https://github.com/tyfuser/edge-trt-pipeline)** | **Embodied / C++ Systems** | `C++17` · `Lock-Free` · `Real-Time` | 3-stage zero-copy async edge inference & control pipeline: cache-line-aligned lock-free SPSC (**318.3 M ops/s**, **79x lower p99** vs `std::mutex`), lease-based multi-client control mutex with latching E-Stop (**33.8 M auth/s**), and `DropOldest` backpressure (**9.5x lower p99** under 120 FPS overload). |
-| **[inference-trace](https://github.com/tyfuser/inference-trace)** | **AI Infra / Profiling** | `llama.cpp` · `Node.js` · `Docker` | Streaming LLM inference profiler with real request traces, concurrency comparisons (TTFT p95, throughput, SLA pass rate), and reproducible benchmarks. · [Live Demo](https://tyfuser.github.io/inference-trace/) |
-| **[CharacterChat](https://github.com/tyfuser/CharacterChat)** | **AI Full-Stack** | `Python` · `FastAPI` · `React` · `TS` | Multi-Agent conversation & autonomous group discussion system with Docker Compose deployment, API test suite, and GitHub Actions CI. |
-| **[ChatNote-Web](https://github.com/tyfuser/ChatNote-Web)** | **AI Full-Stack / RAG** | `TypeScript` · `React` · `RAG` | AI knowledge base & companion web platform with citation-grounded RAG Q&A, SM-2 spaced repetition flashcards, OAuth, and extension sync. |
+- **Systems & AI Infra:** `C / C++17` · `Python` · `CUDA` · `HIP / ROCm` · `ARM NEON` · `vLLM` · `SGLang` · `llama.cpp` · `TensorRT` · `ONNX Runtime` · `Linux` · `gdb / rocgdb` · `Docker`
+- **LLM, Agents & Robotics:** `PyTorch` · `LoRA / SFT / DPO` · `Multi-Agent & MCP` · `Hybrid RAG` · `FastAPI` · `TypeScript / React` · `ROS / ROS2` · `3D Vision / SLAM`
+- **Honors:** **Gold Medal** (World Robot Games, Tsinghua CVAiLab) · **Gold Medal (¥20k+)** (RayNeo AR Agent Competition) · **Best Practice Award (¥20k+)** (IntuitionX Hackathon) · **Meritorious Winner** (MCM/ICM) · **First-Class Scholarship** (BUPT → Direct Admission to ICT, CAS)
 
----
-
-### Technical Stack
-
-- **Systems & AI Infra:** `C / C++` · `Python` · `CUDA` · `HIP / ROCm` · `ARM NEON` · `vLLM` · `SGLang` · `llama.cpp` · `TensorRT` · `ONNX Runtime` · `Linux` · `gdb / rocgdb` · `Docker`
-- **LLM & Multi-Agent:** `PyTorch` · `LoRA / SFT / DPO` · `Qwen-VL` · `Multi-Agent Orchestration` · `Hybrid RAG` · `Tool Calling` · `FastAPI`
-- **Client, Web & Robotics:** `TypeScript` · `React` · `ROS / ROS2` · `3D Vision / SLAM` · `WebGL / Three.js`
-
----
-
-### Honors & Awards
-
-- **Gold Medal** — World Robot Games (Wheeled Humanoid Book Organization, Tsinghua CVAiLab)
-- **Gold Medal (¥20,000+)** — RayNeo AR Smart Glasses Agent Competition
-- **Best Practice Award (¥20,000+)** — IntuitionX Hackathon
-- **Meritorious Winner (M Award)** — MCM/ICM Mathematical Contest in Modeling
-- **First-Class Scholarship** — Beijing University of Posts and Telecommunications (Direct Admission to ICT, CAS)
-
----
-
-*Open to **AI Infra / AI Full-Stack / Algorithm & Agent** internship opportunities (3–6 months, Beijing or remote). Feel free to reach out via [yifant584@gmail.com](mailto:yifant584@gmail.com).*
+*Open to **AI Infra / AI Full-Stack / Algorithm & Agent** internship opportunities (3–6 months, Beijing or remote). Reach out via [yifant584@gmail.com](mailto:yifant584@gmail.com).*
