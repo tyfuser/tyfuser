@@ -1,4 +1,4 @@
-# Yifan Tang (唐一帆)
+# Yifan Tang
 
 **M.S. in Computer Science @ Institute of Computing Technology, Chinese Academy of Sciences (ICT, CAS)**  
 B.Eng. @ BUPT · Visiting Research @ NTU · Ex-AI Infra Intern @ Hygon Information · Gold Medal @ World Robot Games (Tsinghua CVAiLab)
