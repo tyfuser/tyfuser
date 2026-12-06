@@ -23,7 +23,8 @@ Previously AI Infra intern at **Hygon**, adapting vLLM / SGLang to Hygon DCU for
 
 - [edge-trt-pipeline](https://github.com/tyfuser/edge-trt-pipeline): lock-free C++17 edge inference and robot control pipeline (SPSC ring at 274M ops/s, CI with ASan / UBSan / TSan)
 - [hybrid-rag-agent](https://github.com/tyfuser/hybrid-rag-agent): multi-agent hybrid RAG evaluated on BEIR SciFact (Recall@10 83.7%, NDCG@10 0.698)
-- [citelens](https://github.com/tyfuser/citelens): local PDF Q&A where every citation jumps to the exact highlighted region of the page
+- [skillforge](https://github.com/tyfuser/skillforge): NeurIPS 2026 SkillRL workbench that distills agent success/failure traces into AAIF `SKILL.md` playbooks with A/B evals, recursive unified-diff evolution, and MCP
+- [citelens](https://github.com/tyfuser/citelens): local PDF Q&A and multi-hop deep research where every citation jumps to the exact highlighted region of the page
 - [a800-ep-xray](https://github.com/tyfuser/a800-ep-xray): 8×A800 NVLink topology probe and MoE expert-parallel straggler simulator
 
 </details>
