@@ -16,7 +16,7 @@ Previously AI Infra intern at **Hygon**, adapting vLLM / SGLang to Hygon DCU for
 
 **[wave64-audit](https://github.com/tyfuser/wave64-audit)**: a static linter for bugs that appear when CUDA kernels written for 32-thread warps run on 64-wide ROCm / DCU wavefronts, such as 32-bit shuffle masks, reductions missing the `offset=32` step, and truncated ballots. It has 11 rules, SARIF output and a GitHub Action. [Live simulator →](https://tyfuser.github.io/wave64-audit/)
 
-**[kvtop](https://github.com/tyfuser/kvtop)**: like `nvtop`, but for the KV cache of vLLM / SGLang servers. It shows block usage, preemptions and prefix-cache hit rate, and `prefix-xray` points to the exact token where a timestamp or reordered JSON silently breaks prefix caching. [Playground →](https://tyfuser.github.io/kvtop/)
+**[kvscope](https://github.com/tyfuser/kvscope)**: like `nvtop`, but for the KV cache of vLLM / SGLang servers. It shows KV usage per engine, preemptions, prefix-cache hits, KV offload and PD transfer, and `prefix-xray` points to the exact place where a timestamp or reordered JSON silently breaks prefix caching. Tested against real vLLM and SGLang on A800.
 
 <details>
 <summary>More</summary>
